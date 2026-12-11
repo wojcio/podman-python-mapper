@@ -689,7 +689,7 @@ class CodeGenerator:
         lines = []
         
         target_config = self.mapping['target']['config']
-        component_config = self.mapping.get('component', {}).get('config', {})
+        component_config = (self.mapping.get('component') or {}).get('config', {})
         
         # In the main function we accept **kwargs for the sources instead
         # For a single source, input_data is a string, for multiple it will be a dict
